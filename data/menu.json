@@ -1,0 +1,412 @@
+{
+    "version": 2,
+    "updatedAt": "2026-12-11T13:06:13+01:00",
+    "gallery": [
+        {
+            "id": "g1",
+            "title": "مجموعه بام‌لند · نظم‌آباد اراک",
+            "src": "assets/img/hero-bg.webp",
+            "alt": "نمای مجموعه کافه و رستوران بام‌لند در نظم‌آباد اراک"
+        },
+        {
+            "id": "g2",
+            "title": "فضای دنج بام‌لند",
+            "src": "assets/img/og.webp",
+            "alt": "فضای کافه بام‌لند"
+        }
+    ],
+    "categories": {
+        "pizza": {
+            "id": "pizza",
+            "name": "پیتزا ایتالیایی",
+            "order": 1
+        },
+        "burgers": {
+            "id": "burgers",
+            "name": "برگر",
+            "order": 2
+        },
+        "pasta": {
+            "id": "pasta",
+            "name": "پاستا",
+            "order": 3
+        },
+        "salads": {
+            "id": "salads",
+            "name": "سالاد",
+            "order": 4
+        },
+        "appetizers": {
+            "id": "appetizers",
+            "name": "پیش‌غذا",
+            "order": 5
+        },
+        "hot_drinks": {
+            "id": "hot_drinks",
+            "name": "نوشیدنی گرم",
+            "order": 10
+        },
+        "tea": {
+            "id": "tea",
+            "name": "چای",
+            "order": 11
+        },
+        "milkshake": {
+            "id": "milkshake",
+            "name": "میلک شیک",
+            "order": 12
+        },
+        "herbal": {
+            "id": "herbal",
+            "name": "دمنوش",
+            "order": 13
+        },
+        "desserts": {
+            "id": "desserts",
+            "name": "دسر",
+            "order": 14
+        }
+    },
+    "items": [
+        {
+            "id": "p2",
+            "name": "پیتزا پپرونی",
+            "category": "pizza",
+            "price": 320000,
+            "description": "سس مخصوص، موزارلا، پپرونی تند، اورگانو",
+            "photo": "",
+            "spicy": true,
+            "available": true,
+            "discount_percent": 10,
+            "discount_until": "2026-12-31T23:59:59"
+        },
+        {
+            "id": "p3",
+            "name": "پیتزا چهارفصل",
+            "category": "pizza",
+            "price": 345000,
+            "description": "قارچ، ژامبون، زیتون، فلفل دلمه‌ای، موزارلا",
+            "photo": "",
+            "spicy": false,
+            "available": true,
+            "discount_percent": 0,
+            "discount_until": null
+        },
+        {
+            "id": "p4",
+            "name": "پیتزا مخصوص بام‌لند",
+            "category": "pizza",
+            "price": 380000,
+            "description": "گوشت رست، قارچ، پنیر گودا، سس مخصوص خانه",
+            "photo": "",
+            "spicy": false,
+            "available": true,
+            "discount_percent": 0,
+            "discount_until": null
+        },
+        {
+            "id": "b1",
+            "name": "برگر کلاسیک",
+            "category": "burgers",
+            "price": 265000,
+            "description": "۱۵۰ گرم گوشت گوساله، پنیر چدار، کاهو، گوجه، سس مخصوص",
+            "photo": "",
+            "spicy": false,
+            "available": true,
+            "discount_percent": 0,
+            "discount_until": null
+        },
+        {
+            "id": "b2",
+            "name": "برگر دوبل",
+            "category": "burgers",
+            "price": 345000,
+            "description": "دو لایه گوشت، پنیر دوبل، بیکن، سس باربیکیو",
+            "photo": "",
+            "spicy": false,
+            "available": true,
+            "discount_percent": 15,
+            "discount_until": "2026-12-20T23:59:59"
+        },
+        {
+            "id": "b3",
+            "name": "چیکن برگر",
+            "category": "burgers",
+            "price": 245000,
+            "description": "فیله مرغ سوخاری، سس سیر، کاهو و خیارشور",
+            "photo": "",
+            "spicy": false,
+            "available": true,
+            "discount_percent": 0,
+            "discount_until": null
+        },
+        {
+            "id": "b4",
+            "name": "برگر قارچ و پنیر",
+            "category": "burgers",
+            "price": 295000,
+            "description": "گوشت، قارچ تفت‌داده، پنیر موتزارلا، سس قارچ",
+            "photo": "",
+            "spicy": false,
+            "available": true,
+            "discount_percent": 0,
+            "discount_until": null
+        },
+        {
+            "id": "pa1",
+            "name": "پاستا آلفردو",
+            "category": "pasta",
+            "price": 275000,
+            "description": "پنه، سس آلفردو خامه، مرغ گریل، پنیر پارمسان",
+            "photo": "",
+            "spicy": false,
+            "available": true,
+            "discount_percent": 0,
+            "discount_until": null
+        },
+        {
+            "id": "pa2",
+            "name": "پاستا بولونیز",
+            "category": "pasta",
+            "price": 290000,
+            "description": "اسپاگتی، سس گوشت بولونیز، پنیر",
+            "photo": "",
+            "spicy": false,
+            "available": true,
+            "discount_percent": 0,
+            "discount_until": null
+        },
+        {
+            "id": "pa3",
+            "name": "پاستا پستو",
+            "category": "pasta",
+            "price": 260000,
+            "description": "پنه، سس پستو ریحان، گوجه خشک، پنیر",
+            "photo": "",
+            "spicy": false,
+            "available": true,
+            "discount_percent": 0,
+            "discount_until": null
+        },
+        {
+            "id": "s1",
+            "name": "سالاد سزار",
+            "category": "salads",
+            "price": 195000,
+            "description": "کاهو رومی، مرغ گریل، نان تست، پنیر پارمسان، سس سزار",
+            "photo": "",
+            "spicy": false,
+            "available": true,
+            "discount_percent": 0,
+            "discount_until": null
+        },
+        {
+            "id": "s2",
+            "name": "سالاد فصل",
+            "category": "salads",
+            "price": 145000,
+            "description": "سبزیجات تازه فصل، ذرت، خیار، گوجه، سس بالزامیک",
+            "photo": "",
+            "spicy": false,
+            "available": true,
+            "discount_percent": 0,
+            "discount_until": null
+        },
+        {
+            "id": "s3",
+            "name": "سالاد یونانی",
+            "category": "salads",
+            "price": 175000,
+            "description": "خیار، گوجه، زیتون، پنیر فتا، پیاز قرمز، روغن زیتون",
+            "photo": "",
+            "spicy": false,
+            "available": true,
+            "discount_percent": 0,
+            "discount_until": null
+        },
+        {
+            "id": "a1",
+            "name": "سیب‌زمینی سرخ‌کرده",
+            "category": "appetizers",
+            "price": 95000,
+            "description": "سیب‌زمینی تازه با سس کچاپ و مایونز",
+            "photo": "",
+            "spicy": false,
+            "available": true,
+            "discount_percent": 0,
+            "discount_until": null
+        },
+        {
+            "id": "a2",
+            "name": "ناگت مرغ",
+            "category": "appetizers",
+            "price": 165000,
+            "description": "۸ عدد ناگت مرغ با سس مخصوص",
+            "photo": "",
+            "spicy": false,
+            "available": true,
+            "discount_percent": 0,
+            "discount_until": null
+        },
+        {
+            "id": "a3",
+            "name": "سس‌های مخصوص",
+            "category": "appetizers",
+            "price": 45000,
+            "description": "سس قارچ، سس سیر یا سس تند",
+            "photo": "",
+            "spicy": false,
+            "available": true,
+            "discount_percent": 0,
+            "discount_until": null
+        },
+        {
+            "id": "d1",
+            "name": "تیرامیسو",
+            "category": "desserts",
+            "price": 185000,
+            "description": "تیرامیسوی خانگی با قهوه اسپرسو و کاکائو",
+            "photo": "",
+            "spicy": false,
+            "available": true,
+            "discount_percent": 0,
+            "discount_until": null
+        },
+        {
+            "id": "d2",
+            "name": "چیزکیک",
+            "category": "desserts",
+            "price": 175000,
+            "description": "چیزکیک نیویورکی با سس توت‌فرنگی",
+            "photo": "",
+            "spicy": false,
+            "available": true,
+            "discount_percent": 0,
+            "discount_until": null
+        },
+        {
+            "id": "h1",
+            "name": "اسپرسو",
+            "category": "hot_drinks",
+            "price": 85000,
+            "description": "اسپرسو دبل شات",
+            "photo": "",
+            "spicy": false,
+            "available": true,
+            "discount_percent": 0,
+            "discount_until": null
+        },
+        {
+            "id": "h2",
+            "name": "کاپوچینو",
+            "category": "hot_drinks",
+            "price": 125000,
+            "description": "اسپرسو، فوم شیر، پودر کاکائو",
+            "photo": "",
+            "spicy": false,
+            "available": true,
+            "discount_percent": 0,
+            "discount_until": null
+        },
+        {
+            "id": "h3",
+            "name": "لاته",
+            "category": "hot_drinks",
+            "price": 135000,
+            "description": "اسپرسو و شیر بخار‌دیده",
+            "photo": "",
+            "spicy": false,
+            "available": true,
+            "discount_percent": 0,
+            "discount_until": null
+        },
+        {
+            "id": "h4",
+            "name": "موکا",
+            "category": "hot_drinks",
+            "price": 145000,
+            "description": "اسپرسو، شکلات، شیر و خامه",
+            "photo": "",
+            "spicy": false,
+            "available": true,
+            "discount_percent": 0,
+            "discount_until": null
+        },
+        {
+            "id": "h5",
+            "name": "آمریکانو",
+            "category": "hot_drinks",
+            "price": 95000,
+            "description": "اسپرسو رقیق‌شده با آب داغ",
+            "photo": "",
+            "spicy": false,
+            "available": true,
+            "discount_percent": 0,
+            "discount_until": null
+        },
+        {
+            "id": "c1",
+            "name": "آیس لاته",
+            "category": "milkshake",
+            "price": 145000,
+            "description": "لاته سرد با یخ",
+            "photo": "",
+            "spicy": false,
+            "available": true,
+            "discount_percent": 0,
+            "discount_until": null
+        },
+        {
+            "id": "c2",
+            "name": "شیک شکلات",
+            "category": "milkshake",
+            "price": 165000,
+            "description": "شیک شکلاتی غلیظ با بستنی",
+            "photo": "",
+            "spicy": false,
+            "available": true,
+            "discount_percent": 0,
+            "discount_until": null
+        },
+        {
+            "id": "c3",
+            "name": "لیموناد",
+            "category": "milkshake",
+            "price": 95000,
+            "description": "لیموناد تازه با نعنا",
+            "photo": "",
+            "spicy": false,
+            "available": true,
+            "discount_percent": 0,
+            "discount_until": null
+        },
+        {
+            "id": "he1",
+            "name": "دمنوش بهارنارنج",
+            "category": "herbal",
+            "price": 110000,
+            "description": "دمنوش آرام‌بخش بهارنارنج",
+            "photo": "",
+            "spicy": false,
+            "available": true,
+            "discount_percent": 0,
+            "discount_until": null
+        },
+        {
+            "id": "he2",
+            "name": "چای ماسالا",
+            "category": "tea",
+            "price": 125000,
+            "description": "چای هندی با ادویه‌های گرم",
+            "photo": "",
+            "spicy": false,
+            "available": true,
+            "discount_percent": 0,
+            "discount_until": null
+        }
+    ],
+    "settings": {
+        "heroImage": "assets/img/hero-bg.webp",
+        "heroImageFallback": "assets/img/hero-bg.jpg"
+    }
+}
